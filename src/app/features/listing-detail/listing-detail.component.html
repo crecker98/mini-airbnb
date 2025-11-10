@@ -1,0 +1,16 @@
+<div class="detail-container" *ngIf="listing">
+  <img class="cover" [src]="listing.image" alt="">
+
+  <div class="info">
+    <h1>{{ listing.title }}</h1>
+    <h3>{{ listing.city }}</h3>
+
+    <p class="description">
+      {{ listing.description }}
+    </p>
+
+    <div class="price-box">
+      <span>{{ listing.price }} € / notte</span>
+    </div>
+  </div>
+</div>

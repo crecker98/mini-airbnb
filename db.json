@@ -1,0 +1,28 @@
+{
+  "listings": [
+    {
+      "id": 1,
+      "title": "Loft moderno in centro",
+      "city": "Milano",
+      "price": 120,
+      "image": "https://picsum.photos/400/300?1",
+      "description": "Spazioso loft con arredi moderni e luce naturale."
+    },
+    {
+      "id": 2,
+      "title": "Appartamento vista mare",
+      "city": "Genova",
+      "price": 95,
+      "image": "https://picsum.photos/400/300?2",
+      "description": "Accogliente appartamento con splendida vista mare."
+    },
+    {
+      "id": 3,
+      "title": "Chalet di montagna",
+      "city": "Courmayeur",
+      "price": 150,
+      "image": "https://picsum.photos/400/300?3",
+      "description": "Chalet tipico immerso nella natura, perfetto per rilassarsi."
+    }
+  ]
+}

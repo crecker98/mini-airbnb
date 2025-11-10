@@ -1,0 +1,6 @@
+<div class="home-container">
+  @for (listing of listings; track listing._id) {
+  <app-listing-card *ngFor="let listing of listings" [listing]="listing">
+  </app-listing-card>
+  }
+</div>
